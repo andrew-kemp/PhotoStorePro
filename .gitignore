@@ -1,0 +1,97 @@
+# WordPress Core Files
+wp-config.php
+wp-config-local.php
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/backups/
+wp-content/backup-db/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+wp-content/object-cache.php
+sitemap.xml
+sitemap.xml.gz
+
+# Dependencies - DO NOT COMMIT vendor/ folder
+# Users must run 'composer install' after cloning
+vendor/
+
+# Generated theme files
+/wp-content/uploads/store-photos/
+
+# OS-Specific Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+.project
+.settings/
+.buildpath
+nbproject/
+.phpintel/
+
+# Log Files
+*.log
+error_log
+debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+php_errors.log
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+.sass-cache/
+
+# Environment Files (Contains sensitive keys)
+.env
+.env.local
+.env.development
+.env.production
+.htaccess
+
+# Package Manager Files
+node_modules/
+package-lock.json
+yarn.lock
+
+# Test and Debug Files
+test-*.php
+debug-*.php
+phpunit.xml
+.phpunit.result.cache
+
+# Database Exports
+*.sql
+*.sqlite
+
+# Compiled Assets (if you use build tools)
+*.css.map
+*.js.map
+
+# Sensitive Configuration
+stripe-config.php
+azure-config.php
+secrets.json
+
+# Composer
+# Uncomment the next line if you want to commit composer.lock
+# composer.lock

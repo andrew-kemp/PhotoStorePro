@@ -1,0 +1,55 @@
+{
+    "name": "andykemp/photostore-pro",
+    "description": "Professional WordPress photography theme with integrated e-commerce, Stripe payments, Azure cloud storage, order management, and email automation. Perfect for photographers selling prints and digital downloads.",
+    "version": "2.0.0",
+    "type": "wordpress-theme",
+    "keywords": [
+        "wordpress",
+        "theme",
+        "photography",
+        "ecommerce",
+        "portfolio",
+        "stripe",
+        "azure",
+        "prints",
+        "gallery",
+        "photos"
+    ],
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Andy Kemp",
+            "email": "andy@andykemp.photography",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "microsoft/azure-storage-blob": "^1.5",
+        "stripe/stripe-php": "^13.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "PhotoStorePro\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "scripts": {
+        "post-install-cmd": [
+            "@php -r \"echo '\\n✅ Dependencies installed successfully!\\n';\"",
+            "@php -r \"echo '📦 PhotoStore Pro is ready to use.\\n';\""
+        ],
+        "post-update-cmd": [
+            "@php -r \"echo '\\n✅ Dependencies updated successfully!\\n';\""
+        ]
+    }
+}

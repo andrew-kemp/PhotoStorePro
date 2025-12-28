@@ -1,0 +1,9 @@
+This is a placeholder for watermark.png
+
+To create your watermark:
+1. Create a PNG image with your photography logo/text
+2. Use a transparent background
+3. Make it approximately 200-300px wide
+4. Save it as 'watermark.png' in this directory
+
+The watermark will be automatically resized to 8% of each photo's width and positioned in the bottom-right corner with 20px padding.

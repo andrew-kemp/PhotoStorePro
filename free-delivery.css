@@ -1,0 +1,11 @@
+/* Free Delivery Notice */
+.free-delivery-notice {
+    background: #f0f8ff;
+    border: 1px solid #0073aa;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 14px;
+    color: #0073aa;
+}
